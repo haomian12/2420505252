@@ -19,7 +19,7 @@ namespace MatchGame
     {
         DispatcherTimer timer = new DispatcherTimer();
         int tenthsOfsecondsElapsed; // 已经过去多少时间
-        int matchesFound; //玩家已经找到了多少对动物
+        int matchesFound=0; //玩家已经找到了多少对动物
 
 
         public MainWindow()
