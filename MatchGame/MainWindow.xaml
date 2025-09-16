@@ -1,0 +1,44 @@
+﻿<Window x:Class="MatchGame.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MatchGame"
+        mc:Ignorable="d"
+        Title="Find all of the matching animals" Height="450" Width="400">
+    <Grid VerticalAlignment="Center" HorizontalAlignment="Center" x:Name="mainGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="0*" />
+            <RowDefinition Height="0*" />
+            <RowDefinition Height="0*" />
+            <RowDefinition Height="0*" />
+            <RowDefinition Height="0*" />
+            <RowDefinition Height="0*" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />
+            <ColumnDefinition />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+        <TextBlock Text="?" Margin="-119,1,0,0" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <TextBlock Text="?" Margin="-119,-81,132,91" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" RenderTransformOrigin="0.715,-0.03"/>
+        <TextBlock Text="?" Margin="-119,-158,0,0" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <TextBlock Text="?" Margin="13,-158,-30,168" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" Grid.Column="3"/>
+        <TextBlock Text="?" Margin="13,-81,-30,90" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" Grid.Column="3"/>
+        <TextBlock Text="?" Margin="-41,-158,53,168" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock Text="?" Margin="88,-81,-104,90" FontSize="36" FontFamily="Segoe UI" Grid.Column="3" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock Text="?" Margin="88,1,-104,8" FontSize="36" FontFamily="Segoe UI" Grid.Column="3" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock Text="?" Margin="-41,1,54,8" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock Text="?" Margin="13,1,-40,8" FontSize="36" FontFamily="Segoe UI" RenderTransformOrigin="1.373,0.443" MouseDown="TextBlock_MouseDown" Grid.Column="3"/>
+        <TextBlock Text="?" Margin="-41,22,54,-70" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" Grid.Row="6"/>
+        <TextBlock Text="?" Margin="-119,22,132,-70" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" Grid.Row="6"/>
+        <TextBlock Text="?" Margin="88,22,-104,-70" FontSize="36" FontFamily="Segoe UI" Grid.Column="3" MouseDown="TextBlock_MouseDown" RenderTransformOrigin="0.335,-0.016" Grid.Row="6"/>
+        <TextBlock Text="?" Margin="13,22,-40,-70" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown" Grid.Row="6" Grid.Column="3"/>
+        <TextBlock Text="?" Margin="-41,-81,54,90" FontSize="36" FontFamily="Segoe UI" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock Text="?" Margin="88,-158,-104,168" FontSize="36" FontFamily="Segoe UI" Grid.Column="3" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock x:Name="timeTextBlock" TextWrapping="Wrap" Text="TextBlock" Margin="-184,101,-190,-188" Grid.Row="6" Grid.ColumnSpan="4" MouseMove="TimeTextBlock_MouseDown" FontSize="36" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+    </Grid>
+</Window>
